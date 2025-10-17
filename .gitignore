@@ -886,6 +886,10 @@ venv.bak/
 data/
 datasets/
 
+!package.json
+!jsconfig.json
+!.eslintrc.json
+
 # ===== CUSTOM PROJECT FILES =====
 # Add any project-specific ignores here
 config/secrets.yml
